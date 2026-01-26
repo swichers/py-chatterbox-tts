@@ -25,7 +25,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        python-version: [env.PYTHON_VERSION]
+        python-version: ["${{ vars.PYTHON_VERSION }}"]
 
     steps:
     - uses: actions/checkout@v5
