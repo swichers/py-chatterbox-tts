@@ -128,3 +128,17 @@ exaggeration = 1.2
 ```
 
 Restart the service to load the new voice.
+
+## Documentation
+
+The API documentation is available in OpenAPI format. To generate the latest `openapi.json` specification:
+
+```bash
+poetry run task generate-docs
+```
+
+The generated file will be located at `docs/openapi/openapi.json`.
+
+Documentation is automatically deployed to GitHub Pages on every push to `main` (or manually triggered).
+HTML documentation: `https://swichers.github.io/py-chatterbox-tts/`
+- Inline docstrings in the source code
